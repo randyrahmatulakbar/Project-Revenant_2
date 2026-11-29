@@ -39,6 +39,7 @@
 [ext_resource type="Script" uid="uid://bki4gbshyu2r3" path="res://tower_void.gd" id="s_void"]
 [ext_resource type="Material" path="res://map/textures/vent_grill.tres" id="vent"]
 [ext_resource type="Material" uid="uid://cqqwh3yx2c0kg" path="res://map/textures/Wood_pillar.tres" id="wood"]
+[ext_resource type="Script" path="res://scene_link.gd" id="s_link"]
 
 [sub_resource type="StandardMaterial3D" id="Mat_void0"]
 transparency = 1
@@ -1852,10 +1853,16 @@ mesh = SubResource("ArrayMesh_fuq5k")
 script = ExtResource("s_exit")
 
 [node name="Panel1" type="CSGBox3D" parent="Exit" unique_id=1942996029]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 65.9, 6.1825805, -190.63599)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 65.76054, 6.150075, -190.64156)
 use_collision = true
-size = Vector3(0.1, 3.3651612, 2.7)
+size = Vector3(0.1, 3.3383088, 2.9243896)
 material = ExtResource("door")
+
+[node name="Panel2" type="CSGBox3D" parent="Exit" unique_id=2036717099]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 65.90387, 6.150075, -190.64156)
+use_collision = true
+size = Vector3(0.1, 3.3383088, 2.9243896)
+material = ExtResource("11_23dnr")
 
 [node name="FrameL1" type="CSGBox3D" parent="Exit" unique_id=32085568]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 65.75, 6.225, -192.236)
@@ -3633,5 +3640,11 @@ lid_lifetime = 8.245
 
 [node name="Shape" type="CollisionShape3D" parent="creates/create/Chest" unique_id=2038025925]
 shape = SubResource("Chest_Box")
+
+[node name="ToBoss" type="Node" parent="."]
+script = ExtResource("s_link")
+next_scene = "res://BossArena.tscn"
+area_path = NodePath("../Finish")
+fade_out = 1.0
 
 [connection signal="climb_finished" from="R4/ladder" to="EnemySpawner" method="start" flags=6]

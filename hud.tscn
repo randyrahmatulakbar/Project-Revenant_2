@@ -833,7 +833,6 @@ grow_vertical = 2
 mouse_filter = 2
 
 [node name="HealthContainer" type="HBoxContainer" parent="Control" unique_id=104834158]
-visible = false
 layout_mode = 1
 anchors_preset = 2
 anchor_top = 1.0
@@ -861,7 +860,6 @@ value = 100.0
 show_percentage = false
 
 [node name="AmmoContainer" type="HBoxContainer" parent="Control" unique_id=1384339246]
-visible = false
 custom_minimum_size = Vector2(50, 0)
 layout_mode = 1
 anchors_preset = 3

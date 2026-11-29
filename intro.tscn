@@ -1158,13 +1158,6 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 20.3, -1.71, -73.1)
 use_collision = true
 material = ExtResource("42_crate")
 
-[node name="Barrel1" type="CSGCylinder3D" parent="map/Detail_R1" unique_id=89460842]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 17.9, -1.61, -72.9)
-use_collision = true
-height = 1.2
-sides = 12
-material = ExtResource("43_barrel")
-
 [node name="Crate6" type="CSGBox3D" parent="map/Detail_R1" unique_id=638888568]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 22.2, -1.46, -100.2)
 use_collision = true
@@ -1189,6 +1182,13 @@ material = ExtResource("43_barrel")
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 20.75, 0.415, -95.5)
 size = Vector3(0.5, 0.03, 12)
 material = ExtResource("41_hazard")
+
+[node name="Barrel1" type="CSGCylinder3D" parent="map/Detail_R1" unique_id=89460842]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 17.9, -1.61, -72.9)
+use_collision = true
+height = 1.2
+sides = 12
+material = ExtResource("43_barrel")
 
 [node name="HazardEdge2" type="CSGBox3D" parent="map/Detail_R1" unique_id=1503383219]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 43.25, 0.415, -95.5)

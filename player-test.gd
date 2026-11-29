@@ -92,6 +92,7 @@ var reserve_ammo: int = 0
 
 # Bullet hole (isi 3 texture di Inspector; tiap tembakan memilih salah satu secara acak)
 @export var bullet_hole_textures: Array[Texture2D] = []
+const CarryOver := preload("res://carry_over.gd")   # HP & senjata yang dibawa antar scene (dipicu SceneLink)
 const MAX_DECALS = 50
 const DECAL_LIFETIME = 8.0
 const DECAL_FADE_TIME = 1.5
@@ -143,6 +144,12 @@ func _ready():
 	var _bs = preload("res://burn_status.gd").new()         # efek terbakar + indikator
 	_bs.name = "BurnStatus"
 	add_child(_bs)
+
+	_restore_carry.call_deferred()                          # setelah semua node (HUD dll.) siap
+
+
+func _restore_carry() -> void:
+	CarryOver.restore(self)
 
 
 func _on_health_changed(current: float, max: float) -> void:

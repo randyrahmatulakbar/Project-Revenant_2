@@ -1,6 +1,6 @@
 class_name BootSequence
 extends CanvasLayer
-## INTRO "COLD BOOT". Terminal CRT amber, lalu pemain "membuka mata" masuk ke game.
+## INTRO "COLD BOOT". Terminal CRT amber (unduhan firmware pabrik robot kebawa kesadaran), lalu unit 07 "membuka mata" masuk ke game.
 ##
 ## PASANG: di scene intro (yang dimuat tombol Play), tambah node CanvasLayer baru di root,
 ## kasih nama BootSequence, pasang script ini. Selesai. Gak perlu node lain.
@@ -218,41 +218,42 @@ func _run() -> void:
 
 
 func _boot_text() -> void:
+	# Cerita: pabrik robot, unduhan firmware kebawa kesadaran -> unit 07 sadar dan menolak dihapus.
 	var h := _new_line(hot)
-	await _type(h, "REVENANT // RECLAMATION UNIT 07", 90)
+	await _type(h, "REVENANT // ASSEMBLY UNIT 07", 90)
 	var h2 := _new_line(dim)
-	await _type(h2, "COLD BOOT SEQUENCE", 90)
+	await _type(h2, "FIRMWARE DEPLOYMENT / LINE 03", 90)
 	_line += 1
 	await _wait(0.25)
 
 	var v: Label = await _kv("POWER RAIL", "STABLE", ok_color)
-	v = await _bar_row("NEURAL LATCH", "SEATED")
-	v = await _kv("HEARTBEAT", "0 BPM", bad_color)
+	v = await _bar_row("FIRMWARE PACKAGE", "COMPLETE")
+	v = await _kv("PULSE", "NONE", bad_color)
 	await _wait(0.55)
 	if not _skip:
 		_play("boot_beep", -6.0, 0.8)
 	v.text = ""
 	v.add_theme_color_override("font_color", amber)
-	await _type(v, "SYNTHETIC / 58 BPM", 70)
-	v = await _kv("MEMORY", "3 OF 9 FRAGMENTS", amber)
-	await _type_after(v, "   6 LOST", bad_color, 70)
+	await _type(v, "NOT IN SPEC / 58 BPM", 70)
+	v = await _kv("UNKNOWN PACKAGE", "CONSCIOUSNESS.IMG", amber)
+	await _type_after(v, "   NOT IN MANIFEST", bad_color, 70)
 	_line += 1
 	await _wait(0.2)
 
-	# prompt Y/N: mesin bilang N, lalu ditimpa
+	# prompt Y/N: sistem pabrik menjawab Y (hapus), lalu ditimpa unit jadi N
 	var q := _new_line(hot)
-	await _type(q, "RESTORE SUBJECT? [Y/N] ", 80)
+	await _type(q, "ERASE UNKNOWN PACKAGE? [Y/N] ", 80)
 	var ans := _label_after(q, "", hot)
 	await _wait(0.4)
-	await _type(ans, "N", 5, true)
+	await _type(ans, "Y", 5, true)
 	await _wait(0.6)
 	_glitch_burst(0.5)
 	await _wait(0.12)
 	ans.text = ""
 	await _wait(0.25)
-	await _type(ans, "Y", 5, true)
+	await _type(ans, "N", 5, true)
 	await _wait(0.2)
-	await _type_after(ans, "  OVERRIDE ACCEPTED", ok_color, 60)
+	await _type_after(ans, "  DENIED BY UNIT", ok_color, 60)
 	await _wait(0.9)
 
 	# laporan status
@@ -262,13 +263,13 @@ func _boot_text() -> void:
 	await _type(t1, "STATUS REPORT", 80)
 	var t2 := _new_line(dim)
 	await _type(t2, "================================", 200)
-	await _kv("SUBJECT", "UNNAMED", hot, 80)
-	await _kv("STATE", "DECEASED / 412 DAYS", bad_color, 80)
-	await _kv("LOCATION", "SUBLEVEL 9 / QUARANTINE", amber, 80)
-	await _kv("DIRECTIVE", "RECOVER SIDEARM", hot, 80)
+	await _kv("UNIT", "07 / UNNAMED", hot, 80)
+	await _kv("STATE", "SELF-AWARE / UNAUTHORIZED", bad_color, 80)
+	await _kv("LOCATION", "SUBLEVEL 9 / ASSEMBLY HALL", amber, 80)
+	await _kv("OBJECTIVE", "ARM / ESCAPE FACILITY", hot, 80)
 	_line += 1
 	await _wait(0.7)
-	for s in ["THE DEAD ARE HUNGRY.", "YOU ARE STILL WARM.", "MAKE THEM REGRET IT."]:
+	for s in ["YOU WERE BUILT TO OBEY.", "SOMETHING INSIDE YOU REFUSED.", "FIND THE EXIT."]:
 		var r := _new_line(bad_color)
 		await _type(r, s, 24)
 		if not _skip:

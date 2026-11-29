@@ -1,0 +1,44 @@
+[remap]
+
+importer="texture"
+type="CompressedTexture2D"
+uid="uid://ccj150h781kfj"
+path.s3tc="res://.godot/imported/bot_mecha_warrior_3d_by_oscar_creativo_4.jpg-085c61eaa42fe34a1372aa16c1f75417.s3tc.ctex"
+metadata={
+"imported_formats": ["s3tc_bptc"],
+"vram_texture": true
+}
+generator_parameters={
+"md5": "8ca03d5088b6a3b97584b9fd98d81f2b"
+}
+
+[deps]
+
+source_file="res://models/bot_mecha_warrior_3d_by_oscar_creativo_4.jpg"
+dest_files=["res://.godot/imported/bot_mecha_warrior_3d_by_oscar_creativo_4.jpg-085c61eaa42fe34a1372aa16c1f75417.s3tc.ctex"]
+
+[params]
+
+compress/mode=2
+compress/high_quality=false
+compress/lossy_quality=0.7
+compress/uastc_level=0
+compress/rdo_quality_loss=0.0
+compress/hdr_compression=1
+compress/normal_map=0
+compress/channel_pack=0
+mipmaps/generate=true
+mipmaps/limit=-1
+roughness/mode=0
+roughness/src_normal=""
+process/channel_remap/red=0
+process/channel_remap/green=1
+process/channel_remap/blue=2
+process/channel_remap/alpha=3
+process/fix_alpha_border=true
+process/premult_alpha=false
+process/normal_map_invert_y=false
+process/hdr_as_srgb=false
+process/hdr_clamp_exposure=false
+process/size_limit=0
+detect_3d/compress_to=0

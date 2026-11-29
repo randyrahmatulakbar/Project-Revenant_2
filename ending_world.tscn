@@ -87,6 +87,18 @@ colors = PackedColorArray(1, 1, 1, 0, 0.8, 0.95, 1, 0.35, 1, 1, 1, 0)
 [sub_resource type="BoxShape3D" id="Ramp_Box"]
 size = Vector3(3.5855956, 0.4, 11.301392)
 
+[sub_resource type="BoxShape3D" id="Ramp2_Box"]
+size = Vector3(4.3, 0.4, 10.8)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_vk0a6"]
+albedo_color = Color(0, 0, 0, 1)
+metallic_specular = 0.0
+roughness = 0.45
+uv1_scale = Vector3(0.4, 0.4, 0.4)
+uv1_triplanar = true
+uv1_world_triplanar = true
+texture_filter = 0
+
 [sub_resource type="Gradient" id="Grad_glow"]
 offsets = PackedFloat32Array(0, 0.4, 1)
 colors = PackedColorArray(1, 0.96, 0.82, 1, 1, 0.94, 0.78, 0.7, 1, 0.9, 0.7, 0)
@@ -983,7 +995,7 @@ size = Vector3(0.5, 10.25, 21)
 material = ExtResource("m_conc")
 
 [node name="ChamberWallR" type="CSGBox3D" parent="Approach2" unique_id=458801107]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4.25, -0.375, 32.5)
+transform = Transform3D(0.9989603, 0, 0, 0, 0.9989603, 0, 0, 0, 0.9989603, 4.2473097, -0.37395263, 32.495827)
 use_collision = true
 size = Vector3(0.5, 10.25, 21)
 material = ExtResource("m_conc")
@@ -1009,103 +1021,103 @@ material = ExtResource("m_ceil")
 [node name="Steps" type="Node3D" parent="Approach2" unique_id=800273516]
 
 [node name="Step1" type="CSGBox3D" parent="Approach2/Steps" unique_id=814932195]
-transform = Transform3D(0.41293114, 0, 0, 0, 1, 0, 0, 0, 0.99999994, 2.2632785, -5.1875, 33.8904)
-size = Vector3(8, 0.625, 0.5)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.26, -5.125, 33.8904)
+size = Vector3(3.3, 0.5, 0.5)
 material = ExtResource("m_metal")
 
 [node name="Step2" type="CSGBox3D" parent="Approach2/Steps" unique_id=1442221087]
-transform = Transform3D(0.41293114, 0, 0, 0, 1, 0, 0, 0, 0.99999994, 2.2632778, -4.876587, 33.3904)
-size = Vector3(8, 0.5031738, 0.5)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.26, -4.875, 33.3904)
+size = Vector3(3.3, 0.5, 0.5)
 material = ExtResource("m_metal")
 
 [node name="Step3" type="CSGBox3D" parent="Approach2/Steps" unique_id=1256120308]
-transform = Transform3D(0.41293114, 0, 0, 0, 1, 0, 0, 0, 0.99999994, 2.2632775, -4.6262207, 32.8904)
-size = Vector3(8, 0.5024414, 0.5)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.26, -4.625, 32.8904)
+size = Vector3(3.3, 0.5, 0.5)
 material = ExtResource("m_metal")
 
 [node name="Step4" type="CSGBox3D" parent="Approach2/Steps" unique_id=1122213947]
-transform = Transform3D(0.41293114, 0, 0, 0, 1, 0, 0, 0, 0.99999994, 2.2632775, -4.3737793, 32.3904)
-size = Vector3(8, 0.4975586, 0.5)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.26, -4.375, 32.3904)
+size = Vector3(3.3, 0.5, 0.5)
 material = ExtResource("m_metal")
 
 [node name="Step5" type="CSGBox3D" parent="Approach2/Steps" unique_id=734352169]
-transform = Transform3D(0.41293114, 0, 0, 0, 1, 0, 0, 0, 0.99999994, 2.2632775, -4.133362, 31.8904)
-size = Vector3(8, 0.51672363, 0.5)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.26, -4.125, 31.8904)
+size = Vector3(3.3, 0.5, 0.5)
 material = ExtResource("m_metal")
 
 [node name="Step6" type="CSGBox3D" parent="Approach2/Steps" unique_id=37067902]
-transform = Transform3D(0.41293114, 0, 0, 0, 1, 0, 0, 0, 0.99999994, 2.2632782, -3.8685913, 31.3904)
-size = Vector3(8, 0.48718262, 0.5)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.26, -3.875, 31.3904)
+size = Vector3(3.3, 0.5, 0.5)
 material = ExtResource("m_metal")
 
 [node name="Step7" type="CSGBox3D" parent="Approach2/Steps" unique_id=767733258]
-transform = Transform3D(0.41293114, 0, 0, 0, 1, 0, 0, 0, 0.99999994, 2.2632785, -3.6044922, 30.8904)
-size = Vector3(8, 0.45898438, 0.5)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.26, -3.625, 30.8904)
+size = Vector3(3.3, 0.5, 0.5)
 material = ExtResource("m_metal")
 
 [node name="Step8" type="CSGBox3D" parent="Approach2/Steps" unique_id=1259797598]
-transform = Transform3D(0.41293114, 0, 0, 0, 1, 0, 0, 0, 0.99999994, 2.2632778, -3.3671875, 30.3904)
-size = Vector3(8, 0.484375, 0.5)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.26, -3.375, 30.3904)
+size = Vector3(3.3, 0.5, 0.5)
 material = ExtResource("m_metal")
 
 [node name="Step9" type="CSGBox3D" parent="Approach2/Steps" unique_id=2059301341]
-transform = Transform3D(0.41293114, 0, 0, 0, 1, 0, 0, 0, 0.99999994, 2.2632778, -3.1166992, 29.8904)
-size = Vector3(8, 0.48339844, 0.5)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.26, -3.125, 29.8904)
+size = Vector3(3.3, 0.5, 0.5)
 material = ExtResource("m_metal")
 
 [node name="Step10" type="CSGBox3D" parent="Approach2/Steps" unique_id=794398932]
-transform = Transform3D(0.41293114, 0, 0, 0, 1, 0, 0, 0, 0.99999994, 2.2632778, -2.8486938, 29.3904)
-size = Vector3(8, 0.4473877, 0.5)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.26, -2.875, 29.3904)
+size = Vector3(3.3, 0.5, 0.5)
 material = ExtResource("m_metal")
 
 [node name="Step11" type="CSGBox3D" parent="Approach2/Steps" unique_id=198520577]
-transform = Transform3D(0.41293114, 0, 0, 0, 1, 0, 0, 0, 0.99999994, 2.2632785, -2.5912476, 28.8904)
-size = Vector3(8, 0.43249512, 0.5)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.26, -2.625, 28.8904)
+size = Vector3(3.3, 0.5, 0.5)
 material = ExtResource("m_metal")
 
 [node name="Step12" type="CSGBox3D" parent="Approach2/Steps" unique_id=1206527603]
-transform = Transform3D(0.41293114, 0, 0, 0, 1, 0, 0, 0, 0.99999994, 2.2632787, -2.36615, 28.3904)
-size = Vector3(8, 0.4822998, 0.5)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.26, -2.375, 28.3904)
+size = Vector3(3.3, 0.5, 0.5)
 material = ExtResource("m_metal")
 
 [node name="Step13" type="CSGBox3D" parent="Approach2/Steps" unique_id=1612345841]
-transform = Transform3D(0.41293114, 0, 0, 0, 1, 0, 0, 0, 0.99999994, 2.263278, -2.1210938, 27.8904)
-size = Vector3(8, 0.4921875, 0.5)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.26, -2.125, 27.8904)
+size = Vector3(3.3, 0.5, 0.5)
 material = ExtResource("m_metal")
 
 [node name="Step14" type="CSGBox3D" parent="Approach2/Steps" unique_id=1132631859]
-transform = Transform3D(0.41293114, 0, 0, 0, 1, 0, 0, 0, 0.99999994, 2.263278, -1.8608398, 27.3904)
-size = Vector3(8, 0.4716797, 0.5)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.26, -1.875, 27.3904)
+size = Vector3(3.3, 0.5, 0.5)
 material = ExtResource("m_metal")
 
 [node name="Step15" type="CSGBox3D" parent="Approach2/Steps" unique_id=978463097]
-transform = Transform3D(0.41293114, 0, 0, 0, 1, 0, 0, 0, 0.99999994, 2.263278, -1.5827637, 26.8904)
-size = Vector3(8, 0.41552734, 0.5)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.26, -1.625, 26.8904)
+size = Vector3(3.3, 0.5, 0.5)
 material = ExtResource("m_metal")
 
 [node name="Step16" type="CSGBox3D" parent="Approach2/Steps" unique_id=1150271070]
-transform = Transform3D(0.41293114, 0, 0, 0, 1, 0, 0, 0, 0.99999994, 2.2632778, -1.3449707, 26.3904)
-size = Vector3(8, 0.4399414, 0.5)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.26, -1.375, 26.3904)
+size = Vector3(3.3, 0.5, 0.5)
 material = ExtResource("m_metal")
 
 [node name="Step17" type="CSGBox3D" parent="Approach2/Steps" unique_id=882101529]
-transform = Transform3D(0.41293114, 0, 0, 0, 1, 0, 0, 0, 0.99999994, 2.263278, -1.1123047, 25.8904)
-size = Vector3(8, 0.47460938, 0.5)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.26, -1.125, 25.8904)
+size = Vector3(3.3, 0.5, 0.5)
 material = ExtResource("m_metal")
 
 [node name="Step18" type="CSGBox3D" parent="Approach2/Steps" unique_id=1032604299]
-transform = Transform3D(0.41293114, 0, 0, 0, 1, 0, 0, 0, 0.99999994, 2.2632787, -0.8354187, 25.3904)
-size = Vector3(8, 0.4208374, 0.5)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.26, -0.875, 25.3904)
+size = Vector3(3.3, 0.5, 0.5)
 material = ExtResource("m_metal")
 
 [node name="Step19" type="CSGBox3D" parent="Approach2/Steps" unique_id=414576776]
-transform = Transform3D(0.41293114, 0, 0, 0, 1, 0, 0, 0, 0.99999994, 2.263278, -0.5946655, 24.8904)
-size = Vector3(8, 0.43933105, 0.5)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.26, -0.625, 24.8904)
+size = Vector3(3.3, 0.5, 0.5)
 material = ExtResource("m_metal")
 
 [node name="Step20" type="CSGBox3D" parent="Approach2/Steps" unique_id=388211000]
-transform = Transform3D(0.41293114, 0, 0, 0, 1, 0, 0, 0, 0.99999994, 2.263278, -0.35177612, 24.3904)
-size = Vector3(8, 0.45355225, 0.5)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.26, -0.375, 24.3904)
+size = Vector3(3.3, 0.5, 0.5)
 material = ExtResource("m_metal")
 
 [node name="Ramp" type="StaticBody3D" parent="Approach2" unique_id=265647971]
@@ -1114,6 +1126,465 @@ transform = Transform3D(1, 0, 0, 0, 0.89443, -0.44721, 0, 0.44721, 0.89443, -1.7
 [node name="Shape" type="CollisionShape3D" parent="Approach2/Ramp" unique_id=515157673]
 transform = Transform3D(1, -9.734435e-13, 0, 0, 1, 0, 0, 0, 1, 2.4072018, 3.8146973e-06, 0.34930038)
 shape = SubResource("Ramp_Box")
+
+[node name="StepsDown" type="Node3D" parent="Approach2" unique_id=1427536900]
+
+[node name="DStep1" type="CSGBox3D" parent="Approach2/StepsDown" unique_id=2071479210]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.925, -5.5097656, 33.32)
+size = Vector3(4.15, 0.51953125, 0.5)
+material = ExtResource("m_metal")
+
+[node name="DStep2" type="CSGBox3D" parent="Approach2/StepsDown" unique_id=443196224]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.925, -5.747986, 32.82)
+size = Vector3(4.15, 0.49597168, 0.5)
+material = ExtResource("m_metal")
+
+[node name="DStep3" type="CSGBox3D" parent="Approach2/StepsDown" unique_id=1746412694]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.9249997, -6.0112915, 32.32)
+size = Vector3(4.15, 0.522583, 0.5)
+material = ExtResource("m_metal")
+
+[node name="DStep4" type="CSGBox3D" parent="Approach2/StepsDown" unique_id=1896189919]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.925, -6.2666016, 31.82)
+size = Vector3(4.15, 0.5332031, 0.5)
+material = ExtResource("m_metal")
+
+[node name="DStep5" type="CSGBox3D" parent="Approach2/StepsDown" unique_id=1161450909]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.925, -6.505493, 31.32)
+size = Vector3(4.15, 0.5109863, 0.5)
+material = ExtResource("m_metal")
+
+[node name="DStep6" type="CSGBox3D" parent="Approach2/StepsDown" unique_id=292542223]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.9249997, -6.7695313, 30.82)
+size = Vector3(4.15, 0.5390625, 0.5)
+material = ExtResource("m_metal")
+
+[node name="DStep7" type="CSGBox3D" parent="Approach2/StepsDown" unique_id=1227292481]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.925, -7.0166626, 30.32)
+size = Vector3(4.15, 0.5333252, 0.5)
+material = ExtResource("m_metal")
+
+[node name="DStep8" type="CSGBox3D" parent="Approach2/StepsDown" unique_id=1946339040]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.925, -7.2562866, 29.82)
+size = Vector3(4.15, 0.51257324, 0.5)
+material = ExtResource("m_metal")
+
+[node name="DStep9" type="CSGBox3D" parent="Approach2/StepsDown" unique_id=264966501]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.9249997, -7.4956665, 29.32)
+size = Vector3(4.15, 0.491333, 0.5)
+material = ExtResource("m_metal")
+
+[node name="DStep10" type="CSGBox3D" parent="Approach2/StepsDown" unique_id=949552839]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.925, -7.7598267, 28.82)
+size = Vector3(4.15, 0.5196533, 0.5)
+material = ExtResource("m_metal")
+
+[node name="DStep11" type="CSGBox3D" parent="Approach2/StepsDown" unique_id=1003789658]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.9249997, -7.956604, 28.32)
+size = Vector3(4.15, 0.413208, 0.5)
+material = ExtResource("m_metal")
+
+[node name="DStep12" type="CSGBox3D" parent="Approach2/StepsDown" unique_id=488408069]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.925, -8.22113, 27.82)
+size = Vector3(4.15, 0.44226074, 0.5)
+material = ExtResource("m_metal")
+
+[node name="DStep13" type="CSGBox3D" parent="Approach2/StepsDown" unique_id=1746846378]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.925, -8.479553, 27.32)
+size = Vector3(4.15, 0.45910645, 0.5)
+material = ExtResource("m_metal")
+
+[node name="DStep14" type="CSGBox3D" parent="Approach2/StepsDown" unique_id=1787769178]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.9249997, -8.751709, 26.82)
+size = Vector3(4.15, 0.50341797, 0.5)
+material = ExtResource("m_metal")
+
+[node name="DStep15" type="CSGBox3D" parent="Approach2/StepsDown" unique_id=1317210936]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.925, -8.992249, 26.32)
+size = Vector3(4.15, 0.48449707, 0.5)
+material = ExtResource("m_metal")
+
+[node name="DStep16" type="CSGBox3D" parent="Approach2/StepsDown" unique_id=1743651485]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.925, -9.250061, 25.82)
+size = Vector3(4.15, 0.5001221, 0.5)
+material = ExtResource("m_metal")
+
+[node name="DStep17" type="CSGBox3D" parent="Approach2/StepsDown" unique_id=1270254528]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.9249997, -9.490234, 25.32)
+size = Vector3(4.15, 0.48046875, 0.5)
+material = ExtResource("m_metal")
+
+[node name="DStep18" type="CSGBox3D" parent="Approach2/StepsDown" unique_id=39320967]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.925, -9.697266, 24.82)
+size = Vector3(4.15, 0.39453125, 0.5)
+material = ExtResource("m_metal")
+
+[node name="DStep19" type="CSGBox3D" parent="Approach2/StepsDown" unique_id=2117725154]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.925, -10.125, 24.32)
+size = Vector3(4.15, 0.75, 0.5)
+material = ExtResource("m_metal")
+
+[node name="RampDown" type="StaticBody3D" parent="Approach2" unique_id=1538250347]
+transform = Transform3D(1, 0, 0, 0, 0.89443, 0.44721, 0, -0.44721, 0.89443, -1.925, -7.6789, 28.9094)
+
+[node name="Shape" type="CollisionShape3D" parent="Approach2/RampDown" unique_id=383098344]
+shape = SubResource("Ramp2_Box")
+
+[node name="StairDivider" type="CSGBox3D" parent="Approach2" unique_id=771589840]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.3, -10.4355955, 28.75)
+use_collision = true
+size = Vector3(0.3, 0.1288085, 9.7)
+material = ExtResource("m_conc")
+
+[node name="UnderStairBack" type="CSGBox3D" parent="Approach2" unique_id=203333397]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.02089777, -8, 33.80505)
+use_collision = true
+size = Vector3(8.958203, 5, 0.5)
+material = ExtResource("m_conc")
+
+[node name="LowerFloor" type="CSGBox3D" parent="Approach2" unique_id=1568471862]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.002507925, -10.243897, 20.540028)
+use_collision = true
+size = Vector3(8.5, 0.5, 7.57688)
+material = ExtResource("m_floor")
+
+[node name="LowerFloor2" type="CSGBox3D" parent="Approach2" unique_id=688903746]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.0025085656, -10.493398, 28.892395)
+use_collision = true
+size = Vector3(8.5, 0.001, 9.625476)
+material = SubResource("StandardMaterial3D_vk0a6")
+
+[node name="LowerWallL" type="CSGBox3D" parent="Approach2" unique_id=224640355]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4.25, -8, 25.175)
+use_collision = true
+size = Vector3(0.5, 5, 16.85)
+material = ExtResource("m_conc")
+
+[node name="LowerWallR" type="CSGBox3D" parent="Approach2" unique_id=1449778204]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4.25, -8, 25.175)
+use_collision = true
+size = Vector3(0.5, 5, 16.85)
+material = ExtResource("m_conc")
+
+[node name="LowerBack" type="CSGBox3D" parent="Approach2" unique_id=829126267]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -8, 17)
+use_collision = true
+size = Vector3(9, 5, 0.5)
+material = ExtResource("m_conc")
+
+[node name="LowerBack2" type="CSGBox3D" parent="Approach2" unique_id=1347298398]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.894494, -8.365168, 17.245665)
+use_collision = true
+size = Vector3(2.8549805, 4.2510986, 0.5)
+material = ExtResource("7_hb8r4")
+
+[node name="LowerCeiling" type="CSGBox3D" parent="Approach2" unique_id=1827875759]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -5.25, 20.575)
+use_collision = true
+size = Vector3(8.5, 0.5, 7.65)
+material = ExtResource("m_ceil")
+
+[node name="SpawnDoor" type="Node3D" parent="Approach2" unique_id=1268006868]
+
+[node name="FrameL" type="CSGBox3D" parent="Approach2/SpawnDoor" unique_id=1404516058]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.3201294, -8.190717, 17.44704)
+use_collision = true
+size = Vector3(0.4, 3.6, 0.4)
+material = ExtResource("m_metal")
+
+[node name="FrameR" type="CSGBox3D" parent="Approach2/SpawnDoor" unique_id=444455614]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.52012944, -8.190717, 17.44704)
+use_collision = true
+size = Vector3(0.4, 3.6, 0.4)
+material = ExtResource("m_metal")
+
+[node name="FrameTop" type="CSGBox3D" parent="Approach2/SpawnDoor" unique_id=1327302878]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.9201292, -6.390717, 17.44704)
+use_collision = true
+size = Vector3(3.2, 0.4, 0.4)
+material = ExtResource("m_metal")
+
+[node name="DoorLight" type="OmniLight3D" parent="Approach2/SpawnDoor" unique_id=1764863968]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -6.3, 18.4)
+light_color = Color(1, 0.15, 0.1, 1)
+light_energy = 1.4
+
+[node name="PlayerSpawn" type="Marker3D" parent="Approach2" unique_id=787129079]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.9201291, -9.090717, 18.734697)
+
+[node name="LowerLight" type="OmniLight3D" parent="Approach2" unique_id=2104478327]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -7.3, 21)
+light_color = Color(0.45, 0.8, 0.8, 1)
+light_energy = 2.0
+omni_range = 9.0
+
+[node name="DownStairLight" type="OmniLight3D" parent="Approach2" unique_id=577523577]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.9, -6.5, 29)
+light_color = Color(0.45, 0.8, 0.8, 1)
+light_energy = 1.5
+omni_range = 10.0
+
+[node name="RailUp" type="Node3D" parent="Approach2" unique_id=205506863]
+
+[node name="TopL" type="CSGBox3D" parent="Approach2/RailUp" unique_id=1919947932]
+transform = Transform3D(1, 0, 0, 0, 0.89443, -0.44721, 0, 0.44721, 0.89443, 0.8, -1.6298, 29.4)
+use_collision = true
+size = Vector3(0.07, 0.07, 10.0623)
+material = ExtResource("m_metal")
+
+[node name="MidL" type="CSGBox3D" parent="Approach2/RailUp" unique_id=1372410414]
+transform = Transform3D(1, 0, 0, 0, 0.89443, -0.44721, 0, 0.44721, 0.89443, 0.8, -2.1298, 29.4)
+use_collision = true
+size = Vector3(0.04, 0.04, 10.0623)
+material = ExtResource("m_metal")
+
+[node name="PostL1" type="CSGBox3D" parent="Approach2/RailUp" unique_id=51252153]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.8, 0.0652, 24.9)
+use_collision = true
+size = Vector3(0.07, 1.19, 0.07)
+material = ExtResource("m_metal")
+
+[node name="PostL2" type="CSGBox3D" parent="Approach2/RailUp" unique_id=1631089977]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.8, -0.9348, 26.9)
+use_collision = true
+size = Vector3(0.07, 1.19, 0.07)
+material = ExtResource("m_metal")
+
+[node name="PostL3" type="CSGBox3D" parent="Approach2/RailUp" unique_id=698080515]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.8, -1.9348, 28.9)
+use_collision = true
+size = Vector3(0.07, 1.19, 0.07)
+material = ExtResource("m_metal")
+
+[node name="PostL4" type="CSGBox3D" parent="Approach2/RailUp" unique_id=2010389718]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.8, -2.9348, 30.9)
+use_collision = true
+size = Vector3(0.07, 1.19, 0.07)
+material = ExtResource("m_metal")
+
+[node name="PostL5" type="CSGBox3D" parent="Approach2/RailUp" unique_id=498730980]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.8, -3.9348, 32.9)
+use_collision = true
+size = Vector3(0.07, 1.19, 0.07)
+material = ExtResource("m_metal")
+
+[node name="PostL6" type="CSGBox3D" parent="Approach2/RailUp" unique_id=361941147]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.8, -4.4348, 33.9)
+use_collision = true
+size = Vector3(0.07, 1.19, 0.07)
+material = ExtResource("m_metal")
+
+[node name="TopR" type="CSGBox3D" parent="Approach2/RailUp" unique_id=1617625529]
+transform = Transform3D(1, 0, 0, 0, 0.89443, -0.44721, 0, 0.44721, 0.89443, 3.78, -1.6298, 29.4)
+size = Vector3(0.07, 0.07, 10.0623)
+material = ExtResource("m_metal")
+
+[node name="MidR" type="CSGBox3D" parent="Approach2/RailUp" unique_id=156843174]
+transform = Transform3D(1, 0, 0, 0, 0.89443, -0.44721, 0, 0.44721, 0.89443, 3.78, -2.1298, 29.4)
+size = Vector3(0.04, 0.04, 10.0623)
+material = ExtResource("m_metal")
+
+[node name="PostR1" type="CSGBox3D" parent="Approach2/RailUp" unique_id=1223257195]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3.78, 0.0652, 24.9)
+size = Vector3(0.07, 1.19, 0.07)
+material = ExtResource("m_metal")
+
+[node name="PostR2" type="CSGBox3D" parent="Approach2/RailUp" unique_id=1161206864]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3.78, -0.9348, 26.9)
+size = Vector3(0.07, 1.19, 0.07)
+material = ExtResource("m_metal")
+
+[node name="PostR3" type="CSGBox3D" parent="Approach2/RailUp" unique_id=1905806832]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3.78, -1.9348, 28.9)
+size = Vector3(0.07, 1.19, 0.07)
+material = ExtResource("m_metal")
+
+[node name="PostR4" type="CSGBox3D" parent="Approach2/RailUp" unique_id=948279903]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3.78, -2.9348, 30.9)
+size = Vector3(0.07, 1.19, 0.07)
+material = ExtResource("m_metal")
+
+[node name="PostR5" type="CSGBox3D" parent="Approach2/RailUp" unique_id=843574314]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3.78, -3.9348, 32.9)
+size = Vector3(0.07, 1.19, 0.07)
+material = ExtResource("m_metal")
+
+[node name="PostR6" type="CSGBox3D" parent="Approach2/RailUp" unique_id=1112261673]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3.78, -4.4348, 33.9)
+size = Vector3(0.07, 1.19, 0.07)
+material = ExtResource("m_metal")
+
+[node name="railstraight" type="Node3D" parent="Approach2/RailUp" unique_id=1477545338]
+transform = Transform3D(-4.371138e-08, 0, 1, 0, 1, 0, -1, 0, -4.371138e-08, -32.159, -0.29, 25.01)
+
+[node name="TopL2" type="CSGBox3D" parent="Approach2/RailUp/railstraight" unique_id=1753428314]
+transform = Transform3D(0.9989603, 0, 0, 0, 0.99896115, 0, 0, 0, 0.99896115, 0.80089664, 1.3186364, 28.503242)
+use_collision = true
+size = Vector3(0.07, 0.07, 9.209983)
+material = ExtResource("m_metal")
+
+[node name="MidL2" type="CSGBox3D" parent="Approach2/RailUp/railstraight" unique_id=1798363953]
+transform = Transform3D(0.9989603, 0, 0, 0, 0.99896115, 0, 0, 0, 0.99896115, 0.80089676, 0.81915605, 28.512688)
+use_collision = true
+size = Vector3(0.04, 0.04, 9.228904)
+material = ExtResource("m_metal")
+
+[node name="PostL7" type="CSGBox3D" parent="Approach2/RailUp/railstraight" unique_id=1023415743]
+transform = Transform3D(0.9989603, 0, 0, 0, 0.9989603, 0, 0, 0, 0.9989603, 0.8008968, 0.75789857, 24.433632)
+use_collision = true
+size = Vector3(0.07, 1.19, 0.07)
+material = ExtResource("m_metal")
+
+[node name="PostL8" type="CSGBox3D" parent="Approach2/RailUp/railstraight" unique_id=248568511]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.79999983, 0.73375297, 26.429417)
+use_collision = true
+size = Vector3(0.07, 1.19, 0.07)
+material = ExtResource("m_metal")
+
+[node name="PostL9" type="CSGBox3D" parent="Approach2/RailUp/railstraight" unique_id=1700278383]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.79999983, 0.74148417, 28.429417)
+use_collision = true
+size = Vector3(0.07, 1.19, 0.07)
+material = ExtResource("m_metal")
+
+[node name="PostL10" type="CSGBox3D" parent="Approach2/RailUp/railstraight" unique_id=249720166]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.7999997, 0.72874457, 30.429417)
+use_collision = true
+size = Vector3(0.07, 1.19, 0.07)
+material = ExtResource("m_metal")
+
+[node name="PostL11" type="CSGBox3D" parent="Approach2/RailUp/railstraight" unique_id=931915001]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.79999983, 0.7403761, 32.429417)
+use_collision = true
+size = Vector3(0.07, 1.19, 0.07)
+material = ExtResource("m_metal")
+
+[node name="RailDown" type="Node3D" parent="Approach2" unique_id=1527430741]
+
+[node name="TopL" type="CSGBox3D" parent="Approach2/RailDown" unique_id=1825491832]
+transform = Transform3D(1, 0, 0, 0, 0.89443, 0.44721, 0, -0.44721, 0.89443, -3.8, -6.46, 28.9)
+size = Vector3(0.07, 0.07, 10.0623)
+material = ExtResource("m_metal")
+
+[node name="MidL" type="CSGBox3D" parent="Approach2/RailDown" unique_id=967649007]
+transform = Transform3D(1, 0, 0, 0, 0.89443, 0.44721, 0, -0.44721, 0.89443, -3.8, -6.96, 28.9)
+size = Vector3(0.04, 0.04, 10.0623)
+material = ExtResource("m_metal")
+
+[node name="PostL1" type="CSGBox3D" parent="Approach2/RailDown" unique_id=847301562]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.8, -9.265, 24.4)
+size = Vector3(0.07, 1.19, 0.07)
+material = ExtResource("m_metal")
+
+[node name="PostL2" type="CSGBox3D" parent="Approach2/RailDown" unique_id=1269649899]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.8, -8.265, 26.4)
+size = Vector3(0.07, 1.19, 0.07)
+material = ExtResource("m_metal")
+
+[node name="PostL3" type="CSGBox3D" parent="Approach2/RailDown" unique_id=1121747536]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.8, -7.265, 28.4)
+size = Vector3(0.07, 1.19, 0.07)
+material = ExtResource("m_metal")
+
+[node name="PostL4" type="CSGBox3D" parent="Approach2/RailDown" unique_id=1708302150]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.8, -6.265, 30.4)
+size = Vector3(0.07, 1.19, 0.07)
+material = ExtResource("m_metal")
+
+[node name="PostL5" type="CSGBox3D" parent="Approach2/RailDown" unique_id=377769536]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.8, -5.265, 32.4)
+size = Vector3(0.07, 1.19, 0.07)
+material = ExtResource("m_metal")
+
+[node name="PostL6" type="CSGBox3D" parent="Approach2/RailDown" unique_id=1617712313]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.8, -4.765, 33.4)
+size = Vector3(0.07, 1.19, 0.07)
+material = ExtResource("m_metal")
+
+[node name="TopL2" type="CSGBox3D" parent="Approach2/RailDown" unique_id=796326303]
+transform = Transform3D(1, 0, 0, 0, 0.89443, 0.44721, 0, -0.44721, 0.89443, 0.075131156, -6.46, 28.900002)
+size = Vector3(0.07, 0.07, 10.0623)
+material = ExtResource("m_metal")
+
+[node name="MidL2" type="CSGBox3D" parent="Approach2/RailDown" unique_id=479982630]
+transform = Transform3D(1, 0, 0, 0, 0.89443, 0.44721, 0, -0.44721, 0.89443, 0.075131156, -6.96, 28.900002)
+size = Vector3(0.04, 0.04, 10.0623)
+material = ExtResource("m_metal")
+
+[node name="PostL7" type="CSGBox3D" parent="Approach2/RailDown" unique_id=591487180]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.07513107, -9.265, 24.400002)
+size = Vector3(0.07, 1.19, 0.07)
+material = ExtResource("m_metal")
+
+[node name="PostL8" type="CSGBox3D" parent="Approach2/RailDown" unique_id=1625351808]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.07513115, -8.265, 26.400002)
+size = Vector3(0.07, 1.19, 0.07)
+material = ExtResource("m_metal")
+
+[node name="PostL9" type="CSGBox3D" parent="Approach2/RailDown" unique_id=2067424686]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.07513096, -7.265, 28.400002)
+size = Vector3(0.07, 1.19, 0.07)
+material = ExtResource("m_metal")
+
+[node name="PostL10" type="CSGBox3D" parent="Approach2/RailDown" unique_id=212955834]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.07513102, -6.265, 30.400002)
+size = Vector3(0.07, 1.19, 0.07)
+material = ExtResource("m_metal")
+
+[node name="PostL11" type="CSGBox3D" parent="Approach2/RailDown" unique_id=1410499185]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.07513109, -5.265, 32.4)
+size = Vector3(0.07, 1.19, 0.07)
+material = ExtResource("m_metal")
+
+[node name="PostL12" type="CSGBox3D" parent="Approach2/RailDown" unique_id=1142122998]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.075131014, -4.765, 33.4)
+size = Vector3(0.07, 1.19, 0.07)
+material = ExtResource("m_metal")
+
+[node name="railstraight2" type="Node3D" parent="Approach2/RailDown" unique_id=12552740]
+transform = Transform3D(-4.371138e-08, 0, 1, 0, 1, 0, -1, 0, -4.371138e-08, -23.415142, -10.204, 25.009998)
+
+[node name="TopL2" type="CSGBox3D" parent="Approach2/RailDown/railstraight2" unique_id=284528404]
+transform = Transform3D(0.9989603, 0, 0, 0, 0.99896115, 0, 0, 0, 0.99896115, 0.80089664, 1.3186364, 28.503242)
+use_collision = true
+size = Vector3(0.07, 0.07, 9.209983)
+material = ExtResource("m_metal")
+
+[node name="MidL2" type="CSGBox3D" parent="Approach2/RailDown/railstraight2" unique_id=1775929175]
+transform = Transform3D(0.9989603, 0, 0, 0, 0.99896115, 0, 0, 0, 0.99896115, 0.80089676, 0.81915605, 28.512688)
+use_collision = true
+size = Vector3(0.04, 0.04, 9.228904)
+material = ExtResource("m_metal")
+
+[node name="PostL7" type="CSGBox3D" parent="Approach2/RailDown/railstraight2" unique_id=97512105]
+transform = Transform3D(0.9989603, 0, 0, 0, 0.9989603, 0, 0, 0, 0.9989603, 0.8008968, 0.75789857, 24.433632)
+use_collision = true
+size = Vector3(0.07, 1.19, 0.07)
+material = ExtResource("m_metal")
+
+[node name="PostL8" type="CSGBox3D" parent="Approach2/RailDown/railstraight2" unique_id=1868888097]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.79999983, 0.73375297, 26.429417)
+use_collision = true
+size = Vector3(0.07, 1.19, 0.07)
+material = ExtResource("m_metal")
+
+[node name="PostL9" type="CSGBox3D" parent="Approach2/RailDown/railstraight2" unique_id=1101964409]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.79999983, 0.74148417, 28.429417)
+use_collision = true
+size = Vector3(0.07, 1.19, 0.07)
+material = ExtResource("m_metal")
+
+[node name="PostL10" type="CSGBox3D" parent="Approach2/RailDown/railstraight2" unique_id=614048205]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.7999997, 0.72874457, 30.429417)
+use_collision = true
+size = Vector3(0.07, 1.19, 0.07)
+material = ExtResource("m_metal")
+
+[node name="PostL11" type="CSGBox3D" parent="Approach2/RailDown/railstraight2" unique_id=1144132614]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.79999983, 0.7403761, 32.429417)
+use_collision = true
+size = Vector3(0.07, 1.19, 0.07)
+material = ExtResource("m_metal")
 
 [node name="ChamberLight" type="OmniLight3D" parent="Approach2" unique_id=1233492431]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -2.5, 34)
@@ -1143,7 +1614,7 @@ omni_range = 24.0
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1, -43)
 
 [node name="Player" parent="." unique_id=659318989 instance=ExtResource("pl_scene")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.9463391, 0.8913369, -33.75761)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.9393933, -9.05584, -28.868017)
 
 [node name="HUD" parent="." unique_id=1145348553 groups=["hud"] instance=ExtResource("hud_scene")]
 

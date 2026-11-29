@@ -31,6 +31,12 @@ extends Node3D
 @export var end_title := "T H E   E N D"
 @export var end_sub := "TERIMA KASIH SUDAH BERMAIN"
 
+@export_group("Musik")
+@export var music_path := "res://sfx/year_of_the_cup.mp3"   # taruh mp3-nya di sini (atau ganti path)
+@export var music_intro_end := 7.0         # bagian awal diputar sampai detik ini...
+@export var music_resume_at := 46.0        # ...lalu langsung lompat ke detik ini dan lanjut sampai ending selesai
+@export var music_volume_db := -4.0
+
 # Salinan ENTRIES dari menu_controller.gd. Kalau credits di menu diubah, ubah di sini juga.
 const ENTRIES := [
 	{"title": "PROJECT REVENANT"},
@@ -63,10 +69,15 @@ const ENTRIES := [
 	{"item": "PSX Hands Monster (PS2 Style) - petya-petyavich"},
 	{"item": "Silent Hill 1 Monsters - Groaner - vinrax"},
 	{"item": "Monster PS1 Style - DAELHERI"},
+	{"item": "BOT MECHA Warrior 3d - Oscar Creativo"},
+	{"item": "Hellfire Missile - xephoney"},
 	{"sub": "Audio & Sound Effects"},
 	{"item": "YouTube Audio Library"},
 	{"item": "Freesound.org & Itch.io Audio Assets"},
 	{"item": "UI click sound - Universfield"},
+	{"item": "All I Am - Ninajirachi"},
+	{"item": "Year of the Cup - Porter Robinson"},
+	{"item": "You Can't Run From Me (Cyberpunk: Edgerunners 2) - Rico Nasty"},
 	{"sub": "Font"},
 	{"item": "Rajdhani - Indian Type Foundry"},
 
@@ -88,6 +99,7 @@ var _title: Label
 var _sub: Label
 var _credits_root: Control
 var _credits: VBoxContainer
+var _music: AudioStreamPlayer
 
 
 func _ready() -> void:
@@ -188,6 +200,7 @@ func _reenter_building() -> void:
 
 func _end() -> void:
 	_ending = true
+	_start_music()
 	_player.velocity = Vector3.ZERO
 	_player.set_physics_process(false)
 	_player.set_process_unhandled_input(false)
@@ -215,7 +228,27 @@ func _roll_credits() -> void:
 	tw.tween_property(_credits, "position:y", -_credits.size.y, dist / maxf(credits_speed, 1.0))
 	tw.tween_interval(1.0)
 	tw.tween_property(_black, "color:a", 1.0, 1.2)
+	if _music:
+		tw.parallel().tween_property(_music, "volume_db", -40.0, 1.2)
 	tw.tween_callback(_go_menu)
+
+
+# Lagu mulai saat ending dimulai: 0:00-0:07, potong langsung ke 0:46, lanjut sampai selesai.
+func _start_music() -> void:
+	if not ResourceLoader.exists(music_path):
+		push_warning("EndingController: music_path '%s' tidak ketemu" % music_path)
+		return
+	_music = AudioStreamPlayer.new()
+	_music.stream = load(music_path)
+	_music.volume_db = -40.0
+	add_child(_music)
+	_music.play(0.0)
+	var tw := create_tween()
+	tw.tween_property(_music, "volume_db", music_volume_db, 0.4)
+	tw.tween_interval(maxf(music_intro_end - 0.4 - 0.1, 0.0))
+	tw.tween_property(_music, "volume_db", -40.0, 0.1)           # fade super singkat supaya potongan tidak "klik"
+	tw.tween_callback(func() -> void: _music.seek(music_resume_at))
+	tw.tween_property(_music, "volume_db", music_volume_db, 0.1)
 
 
 func _go_menu() -> void:

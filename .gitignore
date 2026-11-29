@@ -1,3 +1,4 @@
 # Godot 4+ specific ignores
 .godot/
 /android/
+models/bot_mecha_warrior_3d_by_oscar_creativo.glb
